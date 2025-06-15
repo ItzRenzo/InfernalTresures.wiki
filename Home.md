@@ -3,7 +3,7 @@
 <!--StartFragment--><html><head></head><body><h1>Welcome to InfernalTreasures Wiki</h1>
 <p><img src="https://img.shields.io/badge/Minecraft-Plugin-green?style=for-the-badge&amp;logo=minecraft" alt="InfernalTreasures Banner">
 <img src="https://img.shields.io/badge/Version-1.0-blue?style=for-the-badge" alt="Version">
-<img src="https://img.shields.io/badge/Server-1.20+-orange?style=for-the-badge" alt="Server"></p>
+<img src="https://img.shields.io/badge/Server-1.21+-orange?style=for-the-badge" alt="Server"></p>
 <p><strong>InfernalTreasures</strong> is a Minecraft plugin that adds an exciting treasure hunting mechanic to your mining experience! Discover valuable treasures hidden within blocks as you mine, with biome-specific loot and customizable rarity systems.</p>
 <h2>🌟 Key Features</h2>
 <ul>
