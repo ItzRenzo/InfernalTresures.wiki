@@ -6,9 +6,9 @@ This guide will walk you through installing InfernalTreasures on your Minecraft 
 
 Before installing InfernalTreasures, ensure your server meets these requirements:
 
-- **Minecraft Server Version**: 1.20 or higher
-- **Java Version**: 17 or higher
-- **Server Software**: Spigot, Paper, or compatible fork
+- **Minecraft Server Version**: 1.21 or higher
+- **Java Version**: 21 or higher
+- **Server Software**: Paper, or compatible fork
 - **Server Access**: Ability to restart the server and edit configuration files
 
 ## 📥 Download
@@ -113,8 +113,8 @@ By default, all players can find treasures. Configure permissions in your permis
 ## 🚨 Troubleshooting
 
 ### Plugin Not Loading
-- Verify your server version is 1.20+
-- Check Java version is 17+
+- Verify your server version is 1.21+
+- Check Java version is 21+
 - Look for error messages in the server console
 - Ensure the JAR file is not corrupted
 
